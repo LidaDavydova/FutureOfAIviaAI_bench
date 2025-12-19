@@ -1,0 +1,1 @@
+AUC=0.7816 | delta=5 cutoff=25 min_edges=1 edges_used=500000 dim=128 layers=3 epochs=10 lr=0.001 wd=0.0001
